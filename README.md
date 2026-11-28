@@ -1,4 +1,4 @@
-# image-project
+# image-tracer
 
 Makes images look hand-traced. Given an image, it finds the edges, outlines them in black, and fills each enclosed region with that region's average color, so the result looks like a digital line drawing with flat color fills.
 
