@@ -1,5 +1,5 @@
 {
-  "name": "image-project",
+  "name": "image-tracer",
   "version": "1.0.0",
   "description": "simplifies images as if traced digitally",
   "main": "src/main.js",
